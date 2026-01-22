@@ -1,73 +1,67 @@
-# React + TypeScript + Vite
+# TiltTune AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TiltTune is a tilt-aware mood and recovery engine designed for competitive gamers. It analyzes gameplay footage to detect tilt patterns, performance instability, and stress signals, then recommends recovery strategies using audio and actionable insights.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What It Does
 
-## React Compiler
+TiltTune processes short gameplay clips to measure micro-movements such as crosshair jitter and reaction inconsistency. Using these signals, it computes a tilt index, evaluates mental state, and suggests performance and recovery actions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Core Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Gameplay clip analysis
+- Tilt intensity scoring
+- Performance feedback and improvement logs
+- Stress and volatility tracking over time
+- Audio-based recovery recommendations
+- Session analytics saving
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## How It Works
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. User uploads or syncs a gameplay clip  
+2. Vision model analyzes micro-movement patterns  
+3. Tilt and stress metrics are generated  
+4. Performance advice and recovery audio are suggested  
+5. Analytics can be saved for progress tracking  
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Tech Stack
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Frontend: React, CSS, JavaScript
+- Backend: Node.js, Express
+- AI Processing: Vision-based analysis pipeline
+- External Services: Audio streaming integration
+- Data Storage: Session-based analytics storage
+
+---
+
+## Use Cases
+
+- Competitive FPS players
+- Esports training and review
+- Mental performance tracking
+- Tilt control and consistency improvement
+
+---
+
+## Project Status
+
+This project is an active prototype focused on validating tilt detection, gameplay analytics, and recovery feedback loops.
+
+---
+
+## Future Scope
+
+- Real-time gameplay analysis
+- Deeper stress heatmaps
+- Player history and trends
+- Team and coach dashboards
+- Game-specific tuning profiles
+
+---
