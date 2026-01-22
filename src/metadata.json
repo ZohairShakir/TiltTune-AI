@@ -1,0 +1,7 @@
+
+{
+    "name": "TiltTune: AI Game Mood Analyzer",
+    "description": "A high-performance gaming analysis tool that uses Gemini 3 Vision to detect 'tilt' in gameplay videos and generates matching Spotify recovery playlists.",
+    "requestFramePermissions": ["camera"]
+  }
+  

@@ -1,0 +1,4 @@
+/* Styles are handled via Tailwind CDN in index.html */
+body {
+  font-family: 'Inter', sans-serif;
+}
